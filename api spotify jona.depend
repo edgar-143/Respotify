@@ -1,0 +1,334 @@
+# depslib dependency file v1.0
+1760575638 source:c:\users\edgrm\documents\c++\api spotify jona\main.cpp
+	<iostream>
+	<string>
+	"Usuarios.h"
+	"Fecha.h"
+	"Track.h"
+	"recomendacionGuardada.h"
+	"Utilities.h"
+	"CurlHandler.h"
+	"SpotifyClient.h"
+	"SearchInterface.h"
+	"json.hpp"
+
+1757493824 c:\users\edgrm\documents\c++\api spotify jona\curl\include\curl\curl.h
+	"curlver.h"
+	"system.h"
+	<stdio.h>
+	<limits.h>
+	<sys/param.h>
+	<sys/types.h>
+	<time.h>
+	<winsock2.h>
+	<ws2tcpip.h>
+	<sys/select.h>
+	<sys/socket.h>
+	<sys/time.h>
+	"easy.h"
+	"multi.h"
+	"urlapi.h"
+	"options.h"
+	"header.h"
+	"websockets.h"
+	"mprintf.h"
+	"typecheck-gcc.h"
+
+1757493824 c:\users\edgrm\documents\c++\api spotify jona\curl\include\curl\curlver.h
+
+1757493824 c:\users\edgrm\documents\c++\api spotify jona\curl\include\curl\system.h
+	<ConditionalMacros.h>
+	<inttypes.h>
+	<inttypes.h>
+	<sys/types.h>
+	<sys/socket.h>
+	<sys/poll.h>
+
+1757493824 c:\users\edgrm\documents\c++\api spotify jona\curl\include\curl\easy.h
+
+1757493824 c:\users\edgrm\documents\c++\api spotify jona\curl\include\curl\multi.h
+	"curl.h"
+
+1757493824 c:\users\edgrm\documents\c++\api spotify jona\curl\include\curl\urlapi.h
+	"curl.h"
+
+1757493824 c:\users\edgrm\documents\c++\api spotify jona\curl\include\curl\options.h
+
+1757493824 c:\users\edgrm\documents\c++\api spotify jona\curl\include\curl\header.h
+
+1757493824 c:\users\edgrm\documents\c++\api spotify jona\curl\include\curl\websockets.h
+
+1757493824 c:\users\edgrm\documents\c++\api spotify jona\curl\include\curl\mprintf.h
+	<stdarg.h>
+	<stdio.h>
+	"curl.h"
+
+1757493824 c:\users\edgrm\documents\c++\api spotify jona\curl\include\curl\typecheck-gcc.h
+
+1759508433 c:\users\edgrm\documents\c++\api spotify jona\json.hpp
+	<algorithm>
+	<cstddef>
+	<functional>
+	<initializer_list>
+	<iosfwd>
+	<iterator>
+	<memory>
+	<numeric>
+	<string>
+	<utility>
+	<vector>
+	<utility>
+	<algorithm>
+	<array>
+	<forward_list>
+	<iterator>
+	<map>
+	<string>
+	<tuple>
+	<type_traits>
+	<unordered_map>
+	<utility>
+	<valarray>
+	<cstddef>
+	<exception>
+	<stdexcept>
+	<string>
+	<vector>
+	<array>
+	<cstddef>
+	<cstdint>
+	<string>
+	<utility>
+	<type_traits>
+	<stdint.h>
+	<stdint.h>
+	<version>
+	<cstdlib>
+	<cassert>
+	<compare>
+	<cstddef>
+	<cstddef>
+	<type_traits>
+	<utility>
+	<limits>
+	<type_traits>
+	<utility>
+	<tuple>
+	<iterator>
+	<cstdint>
+	<map>
+	<memory>
+	<string>
+	<vector>
+	<cstring>
+	<string>
+	<utility>
+	<experimental/filesystem>
+	<filesystem>
+	<algorithm>
+	<iterator>
+	<string>
+	<tuple>
+	<type_traits>
+	<utility>
+	<valarray>
+	<vector>
+	<cstddef>
+	<iterator>
+	<string>
+	<tuple>
+	<utility>
+	<ranges>
+	<cstdint>
+	<tuple>
+	<utility>
+	<cstdint>
+	<cstddef>
+	<functional>
+	<algorithm>
+	<array>
+	<cmath>
+	<cstddef>
+	<cstdint>
+	<cstdio>
+	<cstring>
+	<iterator>
+	<limits>
+	<string>
+	<utility>
+	<vector>
+	<map>
+	<array>
+	<cstddef>
+	<cstring>
+	<iterator>
+	<memory>
+	<numeric>
+	<string>
+	<type_traits>
+	<utility>
+	<cstdio>
+	<istream>
+	<cstddef>
+	<string>
+	<utility>
+	<vector>
+	<array>
+	<clocale>
+	<cstddef>
+	<cstdio>
+	<cstdlib>
+	<initializer_list>
+	<string>
+	<utility>
+	<vector>
+	<cstdint>
+	<utility>
+	<string>
+	<cmath>
+	<cstdint>
+	<functional>
+	<string>
+	<utility>
+	<vector>
+	<cstddef>
+	<limits>
+	<iterator>
+	<type_traits>
+	<cstddef>
+	<iterator>
+	<utility>
+	<algorithm>
+	<cctype>
+	<cerrno>
+	<cstdlib>
+	<iosfwd>
+	<limits>
+	<numeric>
+	<string>
+	<utility>
+	<vector>
+	<initializer_list>
+	<utility>
+	<algorithm>
+	<array>
+	<map>
+	<cmath>
+	<cstdint>
+	<cstring>
+	<limits>
+	<string>
+	<utility>
+	<vector>
+	<algorithm>
+	<cstddef>
+	<iterator>
+	<memory>
+	<string>
+	<vector>
+	<ios>
+	<ostream>
+	<algorithm>
+	<array>
+	<clocale>
+	<cmath>
+	<cstddef>
+	<cstdint>
+	<cstdio>
+	<limits>
+	<string>
+	<iomanip>
+	<type_traits>
+	<utility>
+	<array>
+	<cmath>
+	<cstdint>
+	<cstring>
+	<limits>
+	<type_traits>
+	<functional>
+	<initializer_list>
+	<iterator>
+	<memory>
+	<stdexcept>
+	<type_traits>
+	<utility>
+	<vector>
+	<any>
+	<string_view>
+
+1760562425 source:c:\users\edgrm\documents\c++\api spotify jona\usuarios.cpp
+	"Usuarios.h"
+	<iostream>
+	<cstring>
+	<fstream>
+
+1760562875 c:\users\edgrm\documents\c++\api spotify jona\usuarios.h
+	<cstring>
+
+1760563491 source:c:\users\edgrm\documents\c++\api spotify jona\recomendacionguardada.cpp
+	"RecomendacionGuardada.h"
+
+1760563491 c:\users\edgrm\documents\c++\api spotify jona\recomendacionguardada.h
+	"Fecha.h"
+	"Track.h"
+	<cstring>
+	<iostream>
+
+1760563688 c:\users\edgrm\documents\c++\api spotify jona\fecha.h
+
+1760573814 c:\users\edgrm\documents\c++\api spotify jona\track.h
+	<string>
+	<vector>
+	"json.hpp"
+
+1760564719 source:c:\users\edgrm\documents\c++\api spotify jona\fecha.cpp
+	"Fecha.h"
+	<iostream>
+
+1760573814 source:c:\users\edgrm\documents\c++\api spotify jona\track.cpp
+	"Track.h"
+	<iostream>
+
+1760572900 source:c:\users\edgrm\documents\c++\api spotify jona\curlhandler.cpp
+	"CurlHandler.h"
+	<iostream>
+
+1760572900 c:\users\edgrm\documents\c++\api spotify jona\curlhandler.h
+	<string>
+	<vector>
+	"curl/curl.h"
+	"Utilities.h"
+
+1760572900 c:\users\edgrm\documents\c++\api spotify jona\utilities.h
+	<string>
+	<vector>
+	"curl/curl.h"
+
+1760572900 source:c:\users\edgrm\documents\c++\api spotify jona\utilities.cpp
+	"Utilities.h"
+	<algorithm>
+
+1760573306 source:c:\users\edgrm\documents\c++\api spotify jona\searchinterface.cpp
+	"SearchInterface.h"
+	<iostream>
+
+1760573307 c:\users\edgrm\documents\c++\api spotify jona\searchinterface.h
+	<memory>
+	<vector>
+	<string>
+	"SpotifyClient.h"
+	"Track.h"
+
+1760572900 c:\users\edgrm\documents\c++\api spotify jona\spotifyclient.h
+	<string>
+	<vector>
+	<memory>
+	"CurlHandler.h"
+	"Track.h"
+	"json.hpp"
+
+1760572900 source:c:\users\edgrm\documents\c++\api spotify jona\spotifyclient.cpp
+	"SpotifyClient.h"
+	<iostream>
+
